@@ -1,0 +1,19 @@
+{
+  "name": "考研学习助手",
+  "short_name": "考研助手",
+  "description": "考研每日学习提醒与复盘程序（英语一 + 西医综合306）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
